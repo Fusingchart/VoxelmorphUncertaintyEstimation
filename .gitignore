@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Notebook outputs
+*.nbconvert.ipynb
